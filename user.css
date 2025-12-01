@@ -1,0 +1,72 @@
+.box2{
+    background-color: rgb(107, 56, 56);color: aliceblue;
+    text-shadow: 5px;
+    border-radius: 1px solid;
+    box-shadow: 5px;
+    font-family: Luckiest Guy;
+    font-size: x-large;
+    font-style: normal;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+body{
+    background-image: url(OTT\ Play\ ▶️\ \(@OTT_Army\)\ on\ X.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.box{
+    width: 350px;
+    height: 75pxpx;
+    border: 1px solid;
+    border-radius: 5px;
+    text-shadow: 5px;
+    box-shadow: 5px 5px 10px grey;
+    background-color: rgb(242, 23, 23);
+    padding: 10px;
+    font-family: Luckiest Guy;
+    margin-left: auto;
+    margin-right: auto;
+}
+.box1{
+    width: 350px;
+    height: 75pxpx;
+    border: 1px solid;
+    border-radius: 5px;
+    text-shadow: 5px;
+    box-shadow: 5px 5px 10px black;
+    padding: 10px;
+    font-family: Luckiest Guy;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: rgb(133, 197, 243);
+    box-shadow: 5px,5px,5px grey;
+    text-align: center;
+
+}
+.box3{
+    width: 350px;
+    height: 500px;
+    border: 0px solid;
+    border-radius: 4px;
+    margin-top: 50px;
+    margin-left: 600px;
+}
+#p2{
+    font-family: Orbitron;
+    font-weight: 300px;
+    font-size: 100px;
+    text-shadow: 0px 5px 10px rgb(48, 12, 12);
+    color: rgb(246, 16, 16);
+    padding-top: 1px;
+    padding-left: 300px;
+    animation:mySlide;
+    animation-duration: 5s;
+    animation-play-state: running;
+    
+}
+@keyframes mySlide{
+    from{margin-left: 100px;}
+    to{margin-left: 0px;}
+}

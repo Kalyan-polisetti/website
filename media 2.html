@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .containeer{
+            background-color: green;
+            padding:10px;
+            font-size:12px;
+            display:flex;
+        }
+        .box1{
+            background-color: rgb(15, 119, 13);
+            padding:10px;
+            margin:5px;
+        }
+        .box2{
+            background-color: rgb(33, 87, 131);
+            padding:10px;
+            margin:5px;
+        }
+        .box3{
+            background-color:rgb(155, 120, 187);
+            padding:1opx;
+            margin:5px;
+        }
+        @media(min-width:300px) {
+            .box1{
+                background-color: greenyellow;
+            }
+        }
+        @media(max-width:200px) and (max-width:400px){
+            .box2{
+                background-color: black;
+                font-size:large;
+            }
+        }
+        @media(max-width:300px){
+            .box3{
+                background-color: blue;
+                font-size: 56px;
+            }
+        }
+
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div calss="box1">1</div>
+        <div class="box2">2</div>
+        <div class="box3">3</div>
+    </div>
+</body>
+</html>

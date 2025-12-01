@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="hi()">boo</button>
+    <p id="hi">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius atque quae, doloremque iste molestias possimus veniam adipisci cupiditate esse laboriosam facere dolorem expedita. Praesentium, nam odit. Totam aut quibusdam odit!</p>
+    <button onclick="hd()">Hide</button>
+    <button onclick="sw()">Show</button>
+    <script>
+        let pi = 3.14;
+        const name="sri";
+        document.write("hhdj : "+pi+"<br>");
+        document.write("hu : "+name+"<br>");
+        function hi()
+        {
+            document.body.style.background ="green";
+        }
+        function hd(){
+            document.getElementById("hi").style.display="none";
+        }
+        function sw(){
+            document.getElementById("hi").style.display="block";
+        }
+
+    </script>
+    
+</body>
+
+</html>

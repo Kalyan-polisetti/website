@@ -1,0 +1,43 @@
+#box1{
+    width: 200px;
+    height: 200px;
+    border: 1px solid;
+    text-align: center;
+    background-color: aqua;
+    border-width: 5px;
+    margin-right: auto;
+    margin-left: auto;
+    border-radius: 5px;
+}
+#box2{
+    width: 200px;
+    height: 200px;
+    border: 1px solid;
+    text-align: center;
+    background-color: rgb(17, 0, 255);
+    border-width: 5px;
+    border-radius: 5px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    text-shadow: 5px,5px,5px,rgb(123, 245, 9);
+}
+.box{
+    width: 100px;
+    height: 100px;
+    border: 1px solid;
+    text-align: center;
+    background-color: tomato;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 40px;
+    border-width: 5px;
+    border-radius: 5px;
+}
+
+body{
+    background-image: url(White\ color\ creased\ paper\ tissue\ background\ texture_\ _\ Premium\ Photo.jpeg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}

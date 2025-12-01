@@ -1,0 +1,73 @@
+body{
+    background-image: url(Solo\ leveling.jpeg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+h1{
+    color: rgb(86, 86, 182);
+    text-shadow: 550px;
+    box-shadow: 60px;
+    font-family: "Manufacturing Consent";
+    font-size:75px;
+    background-color: black;
+    border-style: solid;
+    border-color: black;
+    border-radius: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 600px;
+    border-left: double;
+    border-right: double;
+    border-right-color: azure;
+    border-left-color: azure;
+    border-top:double;
+    border-bottom: double;
+    border-top-color: azure;
+    border-bottom-color: azure;
+    border-left-width: 30px;
+    border-right-width: 30px;
+    border-top-width: 30px;
+    border-bottom-width: 30px;
+    text-shadow: 5px,5px,5px,rgb(238, 4, 4);
+
+}
+.odd{
+    border-style: solid;
+    border: width 5px;
+    border-color: rgb(77, 234, 15);
+    border-radius: 10px;
+    color: brown;
+    font-family: Bebas Neue;
+    font-size: x-large;
+    font-style:normal;
+    background-color: azure;
+    padding: 50px;
+    
+}
+.even{
+    border-style: solid;
+    border: width 5px;
+    border-color: rgb(77, 234, 15);
+    border-radius: 10px;
+    color: rgb(255, 0, 0);
+    font-family: Bebas Neue;
+    font-size: x-large;
+    font-style:normal;
+    background-color: azure;
+    padding: 50px;
+}
+.box{
+      border-style: solid;
+    border: width 5px;
+    border-color: rgb(77, 234, 15);
+    border-radius: 10px;
+    color: rgb(255, 0, 0);
+    font-family: Bebas Neue;
+    font-size: x-large;
+    font-style:normal;
+    background-color: azure;
+    padding: 50px;
+    box-shadow: inset;
+
+}

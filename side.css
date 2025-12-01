@@ -1,0 +1,247 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    background-image: url(0065acb7-0d8c-439e-a2dc-31bb82119e31.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.main{
+    height: 100hv;
+    width: 100%;
+}
+.sidebar{
+    position: fixed;
+    background:transparent;
+    backdrop-filter: blur(10px);
+    border-radius: 5px;
+    height: 100vh;
+    width: 270px;
+    box-shadow: 0px 0px 20px rgb(0, 0, 0);
+}
+.media a{
+    justify-content: center;
+    align-items: center;
+    padding: 5px 20px;
+}
+#fac{
+    margin-top: 60%;
+    color: #ffffff;
+    transition: .5s ease;
+}
+#ins{
+    color: #ffffff;
+    transition: .5s ease;
+}
+#twi{
+    color: #ffffff;
+    transition: .5s ease;
+}
+#snap{
+    color: #ffffff;
+    transition: .5s ease;
+}
+#fac:hover{
+    color: rgb(2, 181, 251);
+    transform: scale(1.5);
+}
+#ins:hover{
+    color: rgb(2, 181, 251);
+    transform: scale(1.5);
+}
+#twi:hover{
+    color: rgb(2, 181, 251);
+    transform: scale(1.5);
+}
+#snap:hover{
+    color: rgb(2, 181, 251);
+    transform: scale(1.5)
+}
+#bro{
+    text-transform: uppercase;
+    font-family: sans-serif;
+    word-spacing: 5px;
+    width:50px;
+    color: #ffffff;
+    transition: .5s ease;
+    text-decoration: none;
+    font-family: Bebas Neue,sans-serif;
+    font-size: larger;
+    letter-spacing: 5px;
+    position: relative;
+    left:100px;
+    top: 10px;
+}
+#bro:hover{
+    color: #f43939;
+
+}
+#dash{
+    text-transform: uppercase;
+    text-decoration: none;
+    font-family: sans-serif;
+    word-spacing: 5px;
+    width:60px;
+    justify-content: space-around;
+    display: flex;
+    color: #ffffff;
+    transition: .5s ease;
+    text-decoration: none;
+    font-family: Bebas Neue,sans-serif;
+    font-size: larger;
+    letter-spacing: 5px;
+    position: relative;
+    left:60px;
+    top: 10px;
+    
+}
+#gym{
+    text-transform: uppercase;
+    text-decoration: none;
+    font-family: sans-serif;
+    word-spacing: 5px;
+    width:50px;
+    color: #ffffff;
+    transition: .5s ease;
+    text-decoration: none;
+    font-family: Bebas Neue,sans-serif;
+    font-size: larger;
+    letter-spacing: 5px;
+    position: relative;
+    left:10px;
+    top: 10px;
+}
+#cal{
+    text-transform: uppercase;
+    text-decoration: none;
+    font-family: sans-serif;
+    word-spacing: 5px;
+    width:50px;
+    color: #ffffff;
+    transition: .5s ease;
+    text-decoration: none;
+    font-family: Bebas Neue,sans-serif;
+    font-size: larger;
+    letter-spacing: 5px;
+    position: relative;
+    left:10px;
+    top: 10px;
+}
+#cof{
+    text-transform: uppercase;
+    text-decoration: none;
+    font-family: sans-serif;
+    word-spacing: 5px;
+    width:50px;
+    color: #ffffff;
+    transition: .5s ease;
+    text-decoration: none;
+    font-family: Bebas Neue,sans-serif;
+    font-size: larger;
+    letter-spacing: 5px;
+    position: relative;
+    left:10px;
+    top: 10px;
+}
+#feed{
+    text-transform: uppercase;
+    text-decoration: none;
+    font-family: sans-serif;
+    word-spacing: 5px;
+    width:50px;
+    color: #ffffff;
+    transition: .5s ease;
+    text-decoration: none;
+    font-family: Bebas Neue,sans-serif;
+    font-size: larger;
+    letter-spacing: 5px;
+    position: relative;
+    left:10px;
+    top: 10px;
+}
+#board{
+    text-transform: uppercase;
+    text-decoration: none;
+    font-family: sans-serif;
+    word-spacing: 5px;
+    width:10px;
+    display: flex;
+    justify-content:space-evenly;
+    color: #3fb5d6;
+    transition: .5s ease;
+    text-decoration: none;
+    font-family: Bebas Neue,sans-serif;
+    font-size: x-large;
+    letter-spacing: 5px;
+    position: relative;
+    left:60px;
+    top: 10px;
+}
+#guy{
+   text-decoration: none;
+   text-transform: uppercase;
+    font-family: sans-serif;
+    word-spacing: 5px;
+    width:50px;
+    color: #ffffff;
+    transition: .5s ease;
+    text-decoration: none;
+    font-family: Bebas Neue,sans-serif;
+    font-size: x-large;
+    letter-spacing: 5px;
+    position: relative;
+    left:10px;
+    top: 10px;
+}
+#event{
+     text-transform: uppercase;
+    text-decoration: none;
+    font-family: sans-serif;
+    word-spacing: 5px;
+    width:50px;
+    color: #3fb5d6;
+    transition: .5s ease;
+    text-decoration: none;
+    font-family: Bebas Neue,sans-serif;
+    font-size: x-large;
+    letter-spacing: 5px;
+    position: relative;
+    left:10px;
+    top: 10px;
+}
+#coffee{
+     text-decoration: none;
+   text-transform: uppercase;
+    font-family: sans-serif;
+    word-spacing: 5px;
+    width:50px;
+    color: #ffffff;
+    transition: .5s ease;
+    text-decoration: none;
+    font-family: Bebas Neue,sans-serif;
+    font-size: x-large;
+    letter-spacing: 5px;
+    position: relative;
+    left:10px;
+    top: 10px;
+}
+#back{
+     text-transform: uppercase;
+    text-decoration: none;
+    font-family: sans-serif;
+    word-spacing: 5px;
+    width:50px;
+    color: #3fb5d6;
+    transition: .5s ease;
+    text-decoration: none;
+    font-family: Bebas Neue,sans-serif;
+    font-size: x-large;
+    letter-spacing: 5px;
+    position: relative;
+    left:10px;
+    top: 10px;
+}

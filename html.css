@@ -1,0 +1,66 @@
+body{
+    background-color: bisque;
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
+
+header{
+    text-align: left;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+    font-size: 30px;
+    color: rgb(140, 46, 46);
+    margin-bottom: 20px;
+    border-bottom: 5px solid maroon;
+}
+header img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    float: right;
+}
+
+.contact{
+    border-bottom: 5px solid maroon;
+}
+.contact h2{
+    float: left;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    color: rgb(140, 46, 46);
+
+
+}
+.info{
+    width: 30%;
+    padding-left: 300px;
+    
+
+}
+
+.class{
+    width: 30%;
+    padding-left: 600px;
+    
+    
+    
+}
+.education{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.job h3{
+    font-family: fantasy;
+}
+.skills{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.projects{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.projecth3{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.interests h2{
+    font-family:Arial, Helvetica, sans-serif;
+}

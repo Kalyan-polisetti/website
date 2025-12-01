@@ -1,0 +1,69 @@
+.box{
+    color: aqua;
+    text-align:justify;
+    width:100px;
+    height: 100px;
+    border: 1px solid;
+    border-radius: 5px;
+    background:transparent;
+    margin-left: auto;
+    margin-right: auto;
+    text-align:center;
+    animation: rotate .8s reverse;
+    font-family: Luckiest Guy;
+    box-shadow: 5px 5px 35px #000 ;
+}
+.bow{
+    color: rgb(234, 94, 94);
+    font-family: Luckiest Guy;
+    animation: mySlide .7s ease;
+    text-shadow: 5px 5px 20px #000;
+    text-align: center;
+    text-size-adjust: 5px;
+    text-wrap: 7px;
+    -webkit-text-stroke: #000;
+    letter-spacing: 5px;
+}
+#boo{
+    background-color:green;
+    animation: rotate .8s reverse;
+    font-family: Poppins;
+    text-align: center;
+    outline: none;
+    cursor: pointer;
+    font-size: 1.1em;
+    color: #fff;
+    font-weight: 500;
+    margin-left: 40px;
+    transition: .5s;
+    border-radius: 5px;
+}
+@keyframes mySlide{
+    from{margin-left: 100%;}
+    to{margin-left: 0;}
+}
+@keyframes rotate{
+    from{transform: scaleX(1);}
+    to{transform: scaleX(0);}
+}
+@keyframes trans{
+    from{transform: scaleX(0);}
+    to{transform: scaleX(1);}
+}
+#p1{
+    background-color:rgb(9, 153, 153);
+    color: #fff;
+    border-radius: 5px;
+    border: 1px solid;
+    box-shadow: 3px 3px 15px black;
+    text-align: center;
+    font-family: Poppins;
+    animation: trans .7s ease;
+}
+body{
+    background-image: url(batman-background.jpg.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+

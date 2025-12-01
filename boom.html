@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="boom.css">
+</head>
+<style>
+    body {
+    margin: 0;
+    padding: 0;
+    background: #0e1236;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    height: 200px;
+    aspect-ratio: 1/1;
+    border-radius: 10px;
+    position: relative;
+    --deg: 0deg;
+}
+
+@property --deg {
+    syntax: '<angle>';
+    inherits: true;
+    initial-value: 0deg;
+}
+
+.box::before,
+.box::after {
+    content: "";
+    position: absolute;
+    height: 99.9%;
+    width: 99%;
+    background: conic-gradient(
+        from var(--deg) at center,
+        #00c3ff,
+        #4d0199,
+        #6300c6,
+        #009dcd
+    );
+    
+    z-index: -2;
+    padding: 3px;
+}
+
+.box::before {
+    animation: rotate 2s linear infinite;
+}
+
+.box::after {
+    filter: blur(20px);
+}
+
+@keyframes rotate {
+    from {
+        --deg: 0deg;
+    }
+    to {
+        --deg: 360deg;
+    }
+}
+
+</style>
+<body>
+    <div class="box"></div>
+</body>
+</html>
